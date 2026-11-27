@@ -6,7 +6,6 @@ import {
   Activity,
   Bot,
   CheckSquare,
-  Cpu,
   LayoutDashboard,
   Menu,
   PlusCircle,
@@ -44,9 +43,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
       >
         <div className="flex h-16 items-center justify-between border-b border-slate-800/80 px-5">
           <Link to="/" className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#9945FF] via-[#00E5FF] to-[#14F195] text-[#05070e] shadow-glowPurple">
-              <Cpu className="h-5 w-5" />
-            </div>
+            <img
+              src="/solagent-logo.png"
+              alt="SOLAGENT Logo"
+              className="h-9 w-9 rounded-xl border border-[#9945FF]/40 object-cover shadow-glowPurple"
+            />
             <div>
               <span className="font-display text-lg font-bold tracking-tight text-white">
                 SOLAGENT

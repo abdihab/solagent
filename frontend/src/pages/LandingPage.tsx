@@ -4,7 +4,6 @@ import {
   ArrowRight,
   Bot,
   CheckCircle2,
-  Cpu,
   Lock,
   ShieldCheck,
   Sparkles,
@@ -48,9 +47,11 @@ export function LandingPage() {
     <div className="min-h-screen bg-cyber-grid text-slate-100">
       <header className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#9945FF] via-[#00E5FF] to-[#14F195] text-[#05070e] shadow-glowPurple">
-            <Cpu className="h-5 w-5" />
-          </div>
+          <img
+            src="/solagent-logo.png"
+            alt="SOLAGENT Logo"
+            className="h-10 w-10 rounded-xl border border-[#9945FF]/40 object-cover shadow-glowPurple"
+          />
           <div>
             <span className="font-display text-xl font-bold tracking-tight text-white">
               SOLAGENT
@@ -81,37 +82,49 @@ export function LandingPage() {
       <main className="mx-auto max-w-7xl px-6 pb-20 pt-10">
         {/* Hero */}
         <section className="relative overflow-hidden rounded-3xl border border-slate-800/80 bg-gradient-to-b from-[#11162a]/90 to-[#080b14]/95 p-8 sm:p-14 shadow-glowPurple">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#9945FF]/40 bg-[#9945FF]/15 px-3.5 py-1 text-xs font-medium text-purple-200">
-              <Terminal className="h-3.5 w-3.5 text-[#14F195]" />
-              Autonomous AI Agent Infrastructure on Solana
+          <div className="flex flex-col gap-10 lg:flex-row lg:items-center lg:justify-between">
+            <div className="max-w-3xl">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#9945FF]/40 bg-[#9945FF]/15 px-3.5 py-1 text-xs font-medium text-purple-200">
+                <Terminal className="h-3.5 w-3.5 text-[#14F195]" />
+                Autonomous AI Agent Infrastructure on Solana
+              </div>
+
+              <h1 className="mt-6 font-display text-4xl font-bold tracking-tight text-white sm:text-6xl">
+                Intelligent Agents.{' '}
+                <span className="solana-gradient-text">Verifiable Actions.</span> Powered by Solana.
+              </h1>
+
+              <p className="mt-5 text-lg leading-relaxed text-slate-300">
+                Deploy policy-governed AI agents on Solana Devnet. AI interprets tasks and prepares
+                structured transactions; deterministic permission policies validate every instruction;
+                your wallet remains the sole signing authority.
+              </p>
+
+              <div className="mt-8 flex flex-wrap gap-4">
+                <Link
+                  to="/agents/new"
+                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#9945FF] to-[#00E5FF] px-6 py-3.5 font-display text-sm font-semibold text-[#05070e] shadow-glowCyan transition hover:brightness-110"
+                >
+                  <Bot className="h-4 w-4" />
+                  Create Your First Agent
+                </Link>
+                <Link
+                  to="/dashboard"
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-obsidian/80 px-6 py-3.5 font-display text-sm font-semibold text-white transition hover:border-[#14F195]/60"
+                >
+                  Open Activity Dashboard
+                </Link>
+              </div>
             </div>
 
-            <h1 className="mt-6 font-display text-4xl font-bold tracking-tight text-white sm:text-6xl">
-              Intelligent Agents.{' '}
-              <span className="solana-gradient-text">Verifiable Actions.</span> Powered by Solana.
-            </h1>
-
-            <p className="mt-5 text-lg leading-relaxed text-slate-300">
-              Deploy policy-governed AI agents on Solana Devnet. AI interprets tasks and prepares
-              structured transactions; deterministic permission policies validate every instruction;
-              your wallet remains the sole signing authority.
-            </p>
-
-            <div className="mt-8 flex flex-wrap gap-4">
-              <Link
-                to="/agents/new"
-                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#9945FF] to-[#00E5FF] px-6 py-3.5 font-display text-sm font-semibold text-[#05070e] shadow-glowCyan transition hover:brightness-110"
-              >
-                <Bot className="h-4 w-4" />
-                Create Your First Agent
-              </Link>
-              <Link
-                to="/dashboard"
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-obsidian/80 px-6 py-3.5 font-display text-sm font-semibold text-white transition hover:border-[#14F195]/60"
-              >
-                Open Activity Dashboard
-              </Link>
+            <div className="hidden lg:flex shrink-0 items-center justify-center">
+              <div className="relative rounded-3xl border border-[#00E5FF]/25 bg-void/70 p-4 shadow-glowCyan">
+                <img
+                  src="/solagent-logo.png"
+                  alt="SOLAGENT Emblem"
+                  className="h-44 w-44 rounded-2xl object-cover"
+                />
+              </div>
             </div>
           </div>
 

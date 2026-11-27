@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="frontend/public/solagent-logo.png" alt="SOLAGENT Logo" width="128" />
+</p>
+
 # SOLAGENT — Autonomous AI Agent Infrastructure on Solana
 
 **Intelligent Agents. Verifiable Actions. Powered by Solana.**
