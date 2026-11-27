@@ -66,7 +66,7 @@ Never commit `.env` or expose API keys to the frontend bundle.
 
 ## 4. Deploying Full-Stack SOLAGENT to Vercel
 
-SOLAGENT includes [vercel.json](../vercel.json) and [api/index.ts](../api/index.ts) to host both the React/Vite SPA (`frontend/dist`) and the Express API (`/api/*`) on Vercel.
+SOLAGENT includes [vercel.json](../vercel.json) and [api/index.mjs](../api/index.mjs) to host both the React/Vite SPA (`frontend/dist`) and the Express API (`/api/*`) on Vercel.
 
 1. Push the repository to GitHub.
 2. Import the GitHub repository in Vercel (`https://vercel.com/new`).

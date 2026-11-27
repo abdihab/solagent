@@ -12,5 +12,6 @@ blockchain/.anchor/
 blockchain/test-ledger/
 coverage/
 *.tsbuildinfo
+.vite/
 .DS_Store
 Thumbs.db
